@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Funcionários</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <main class="container">
+    <section class="form-container">
+      <form id="forms">
+        <h1>Cadastro de Funcionários</h1>
+
+        <input id="nome" type="text" placeholder="Informe seu Nome">
+        <input id="gmail" type="email" placeholder="Informe um E-mail válido">
+        <input id="cargo" type="text" placeholder="Informe seu Cargo">
+        <input id="departamento" type="text" placeholder="Informe seu Departamento">
+        <input id="senha" type="password" placeholder="Digite sua Senha">
+
+        <button type="submit" id="submit">Cadastrar Funcionário</button>
+      </form>
+    </section>
+
+    <section class="listar-container">
+      <h2>Funcionários Cadastrados</h2>
+
+      <p id="total-funcionarios">Total de funcionários: 0</p>
+
+      <button type="button" id="list">Atualizar Lista</button>
+
+      <div id="get-content" class="cards-container"></div>
+    </section>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>
